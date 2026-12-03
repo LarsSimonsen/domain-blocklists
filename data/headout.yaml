@@ -31,10 +31,10 @@
       evidence: The live Legal page on this website names Headout Inc. as its legal entity and gives its New York correspondence address, registration number, and legal contact.
 - domain: airporttransfertickets.com
   relationship: operated
-  verified_on: '2026-10-19'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://www.airporttransfertickets.com/company-details/
-      evidence: The live Company details page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
+    - url: https://www.airporttransfertickets.com/legal/
+      evidence: The live Company details/legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address (re-verified 2026-12-02; the page now renders at /legal/).
 - domain: algarve-tour.com
   relationship: operated
   verified_on: '2026-11-01'
@@ -43,10 +43,10 @@
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: alcazar-seville-tickets.com
   relationship: operated
-  verified_on: '2026-09-04'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://www.alcazar-seville-tickets.com/company-details/
-      evidence: The domain's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://alcazar-seville-tickets.com/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.seville-tickets.com/royal-alcazar/, which names Headout; re-verified 2026-12-02.
 - domain: alicante-tickets.com
   relationship: operated
   verified_on: '2026-11-01'
@@ -132,11 +132,11 @@
     - url: https://www.barcelona-tickets.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: barcelonacathedral-tickets.com
-  relationship: owned
-  verified_on: '2026-10-26'
+  relationship: operated
+  verified_on: '2026-12-02'
   sources:
-    - url: https://www.barcelonacathedral-tickets.com/
-      evidence: The live site states it is "Crafted by Headout" and "run by Headout"; the privacy policy defines Company as Headout. Inc., and the footer carries the Headout Inc. legal address.
+    - url: https://barcelonacathedral-tickets.com/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.barcelona-tickets.com/barcelona-cathedral/, which names Headout; re-verified 2026-12-02.
 - domain: basilica-di-san-marco.com
   relationship: operated
   verified_on: '2026-10-19'
@@ -205,7 +205,7 @@
       evidence: The live Company details page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: blue-mountain-day-tours.com
   relationship: operated
-  verified_on: '2026-09-04'
+  verified_on: '2026-12-02'
   sources:
     - url: https://www.blue-mountain-day-tours.com/company-details/
       evidence: The domain's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
@@ -333,13 +333,13 @@
       evidence: The live Company details page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: budapest-tickets.com
   relationship: operated
-  verified_on: '2026-09-04'
+  verified_on: '2026-12-02'
   sources:
     - url: https://www.budapest-tickets.com/company-details/
       evidence: The domain's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
 - domain: cabaret-paris.com
   relationship: operated
-  verified_on: '2026-11-01'
+  verified_on: '2026-12-02'
   sources:
     - url: https://www.cabaret-paris.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
@@ -363,10 +363,10 @@
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: cairo-tickets.com
   relationship: operated
-  verified_on: '2026-09-04'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://www.cairo-tickets.com/company-details/
-      evidence: The domain's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://cairo-tickets.com/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.cairo-ticket.com/, which names Headout; re-verified 2026-12-02.
 - domain: canal-cruise-amsterdam.com
   relationship: operated
   verified_on: '2026-11-01'
@@ -399,10 +399,10 @@
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: castel-sant-angelo-ticket.com
   relationship: operated
-  verified_on: '2026-09-04'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://www.castel-sant-angelo-ticket.com/company-details/
-      evidence: The domain's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://castel-sant-angelo-ticket.com/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.tickets-rome.com/castel-sant-angelo/, which names Headout; re-verified 2026-12-02.
 - domain: chaopharayacruises.com
   relationship: operated
   verified_on: '2026-10-19'
@@ -477,10 +477,10 @@
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: croatia-cruises.com
   relationship: operated
-  verified_on: '2026-09-04'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://www.croatia-cruises.com/company-details/
-      evidence: The domain's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://croatia-cruises.com/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.croatia-cruises.com/legal/, which names Headout; re-verified 2026-12-02.
 - domain: cruises-halongbay.com
   relationship: operated
   verified_on: '2026-10-19'
@@ -615,7 +615,7 @@
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: eiffeltickets.com
   relationship: operated
-  verified_on: '2026-09-04'
+  verified_on: '2026-12-02'
   sources:
     - url: https://www.eiffeltickets.com/company-details/
       evidence: The domain's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
@@ -759,7 +759,7 @@
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: gondola-rides-venice.com
   relationship: operated
-  verified_on: '2026-11-01'
+  verified_on: '2026-12-02'
   sources:
     - url: https://www.gondola-rides-venice.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
@@ -771,10 +771,10 @@
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: grancanaria-tickets.com
   relationship: operated
-  verified_on: '2026-09-04'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://www.grancanaria-tickets.com/company-details/
-      evidence: The domain's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://grancanaria-tickets.com/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.tours-gran-canaria.com/, which names Headout; re-verified 2026-12-02.
 - domain: grand-canyon-helicopters.com
   relationship: operated
   verified_on: '2026-09-04'
@@ -806,13 +806,11 @@
     - url: https://www.hanoi-tickets.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: headout.com
-  relationship: owned
-  verified_on: '2026-09-04'
+  relationship: operated
+  verified_on: '2026-12-02'
   sources:
-    - url: https://hub.headout.com/terms-and-conditions/
-      evidence: Official Headout Hub terms define the Headout booking platform as owned and operated by Headout and state that it is accessible via www.headout.com.
-    - url: https://www.headout.com/company-details/
-      evidence: Headout's live legal page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://headout.com/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.headout.com/legal/, which names Headout; re-verified 2026-12-02.
 - domain: helsinki-tickets.com
   relationship: operated
   verified_on: '2026-11-01'
@@ -995,10 +993,10 @@
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: kuranda-tours.com
   relationship: operated
-  verified_on: '2026-11-09'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://www.kuranda-tours.com/legal/
-      evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
+    - url: https://kuranda-tours.com/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.cairnstickets.com/kuranda-scenic-railway/, which names Headout; re-verified 2026-12-02.
 - domain: kyototickets.com
   relationship: operated
   verified_on: '2026-11-01'
@@ -1133,10 +1131,10 @@
       evidence: The live Company details page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: marche-tickets.com
   relationship: operated
-  verified_on: '2026-09-04'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://www.marche-tickets.com/company-details/
-      evidence: The domain's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://marche-tickets.com/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.marche-tickets.com/legal/, which names Headout; re-verified 2026-12-02.
 - domain: marseille-billets.fr
   relationship: operated
   verified_on: '2026-11-01'
@@ -1282,11 +1280,11 @@
     - url: https://www.new-orleans-tickets.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: new-york-helicopter.com
-  relationship: owned
-  verified_on: '2026-10-26'
+  relationship: operated
+  verified_on: '2026-12-02'
   sources:
-    - url: https://www.new-york-helicopter.com/
-      evidence: The live site states it is "Crafted by Headout" and "run by Headout"; the privacy policy defines Company as Headout. Inc., and the footer carries the Headout Inc. legal address.
+    - url: https://new-york-helicopter.com/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.newyorktickets.com/aerial-sightseeing/helicopter-tours-in-new-york/, which names Headout; re-verified 2026-12-02.
 - domain: newyorktickets.com
   relationship: operated
   verified_on: '2026-11-01'
@@ -1624,11 +1622,11 @@
     - url: https://www.rigi-kulm.com/company-details/
       evidence: The live Company details page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: rio-de-janeiro.com
-  relationship: owned
-  verified_on: '2026-09-04'
+  relationship: operated
+  verified_on: '2026-12-02'
   sources:
-    - url: https://www.rio-de-janeiro.com/company-details/
-      evidence: The domain's live Company details page identifies Headout Inc. as the legal entity and provides registration number 5541011, legal@headout.com, and the Headout correspondence address; ownership was confirmed by the repository maintainer.
+    - url: https://rio-de-janeiro.com/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.rio-de-janeiro.com/legal/, which names Headout; re-verified 2026-12-02.
 - domain: riyadh-tickets.com
   relationship: operated
   verified_on: '2026-11-01'
@@ -1673,10 +1671,10 @@
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: royal-palace-madrid-tickets.com
   relationship: operated
-  verified_on: '2026-09-04'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://www.royal-palace-madrid-tickets.com/company-details/
-      evidence: The domain's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://royal-palace-madrid-tickets.com/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.madrid-ticket.com/royal-palace-madrid/, which names Headout; re-verified 2026-12-02.
 - domain: royalpalaceofnaplestickets.com
   relationship: operated
   verified_on: '2026-09-04'
@@ -1685,10 +1683,10 @@
       evidence: The domain's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
 - domain: safariworldbangkoktickets.com
   relationship: operated
-  verified_on: '2026-09-04'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://www.safariworldbangkoktickets.com/company-details/
-      evidence: The domain's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://safariworldbangkoktickets.com/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.bangkok-tickets.com/safari-world/, which names Headout; re-verified 2026-12-02.
 - domain: salzburg-tickets.com
   relationship: operated
   verified_on: '2026-11-01'
@@ -1853,7 +1851,7 @@
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: st-peters-basilica-tickets.com
   relationship: operated
-  verified_on: '2026-11-01'
+  verified_on: '2026-12-02'
   sources:
     - url: https://www.st-peters-basilica-tickets.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
@@ -1888,11 +1886,11 @@
     - url: https://www.stuttgarttickets.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: sydney-harbour-cruises.com
-  relationship: owned
-  verified_on: '2026-09-04'
+  relationship: operated
+  verified_on: '2026-12-02'
   sources:
-    - url: https://www.sydney-harbour-cruises.com/company-details/
-      evidence: The domain's live Company details page identifies Headout Inc. as the legal entity and provides registration number 5541011, legal@headout.com, and the Headout correspondence address; ownership was confirmed by the repository maintainer.
+    - url: https://sydney-harbour-cruises.com/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.sydney-harbour-cruises.com/legal/, which names Headout; re-verified 2026-12-02.
 - domain: sydneyoperahousetickets.com
   relationship: operated
   verified_on: '2026-09-04'
@@ -1978,11 +1976,11 @@
     - url: https://www.thenewyorktickets.com/company-details/
       evidence: The domain's live legal/terms page includes direct Headout operator language and exposes Headout legal identifiers.
 - domain: theshardtickets.co.uk
-  relationship: owned
-  verified_on: '2026-10-22'
+  relationship: operated
+  verified_on: '2026-12-02'
   sources:
-    - url: https://www.theshardtickets.co.uk/
-      evidence: 'The live site states ''Crafted by Headout, a global experiences brand offering curated tours, tickets & experiences'' and ''Headout is an authorized and trusted partner of this venue'', with a ''© 2014-2026 Headout Inc, 82 Nassau St #60351 New York, NY 10038'' footer; the site is not the venue''s own website.'
+    - url: https://theshardtickets.co.uk/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.london-tickets.co.uk/the-shard/, which names Headout; re-verified 2026-12-02.
 - domain: thessalonikitickets.com
   relationship: operated
   verified_on: '2026-11-01'
@@ -2566,11 +2564,11 @@
     - url: https://www.umbriatickets.com/company-details/
       evidence: The live Company details page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: upo2tickets.co.uk
-  relationship: owned
-  verified_on: '2026-10-22'
+  relationship: operated
+  verified_on: '2026-12-02'
   sources:
-    - url: https://www.upo2tickets.co.uk/
-      evidence: 'The live site states ''Crafted by Headout, a global experiences brand offering curated tours, tickets & experiences'' and ''Headout is an authorized and trusted partner of this venue'', with a ''© 2014-2026 Headout Inc, 82 Nassau St #60351 New York, NY 10038'' footer; the site is not the venue''s own website.'
+    - url: https://upo2tickets.co.uk/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.london-tickets.co.uk/up-at-the-o2/, which names Headout; re-verified 2026-12-02.
 - domain: valleyofthekings-tours.com
   relationship: operated
   verified_on: '2026-11-01'
@@ -2708,16 +2706,16 @@
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: zipline-tickets.com
   relationship: operated
-  verified_on: '2026-10-19'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://www.zipline-tickets.com/company-details/
-      evidence: The live Company details page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
+    - url: https://zipline-tickets.com/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.zipline-tickets.com/legal/, which names Headout; re-verified 2026-12-02.
 - domain: zoo-tickets.com
   relationship: operated
-  verified_on: '2026-09-04'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://www.zoo-tickets.com/company-details/
-      evidence: The domain's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://zoo-tickets.com/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.zoo-tickets.com/legal/, which names Headout; re-verified 2026-12-02.
 - domain: zurich-tour.com
   relationship: operated
   verified_on: '2026-11-01'
@@ -2829,10 +2827,10 @@
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: thetoppenangtickets.com
   relationship: operated
-  verified_on: '2026-09-04'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://www.thetoppenangtickets.com/company-details/
-      evidence: The domain's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://thetoppenangtickets.com/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.penang-tickets.com/the-top-penang/, which names Headout; re-verified 2026-12-02.
 - domain: gentingcablecartickets.com
   relationship: operated
   verified_on: '2026-09-04'
@@ -3003,7 +3001,7 @@
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: budapest-river-cruises.com
   relationship: operated
-  verified_on: '2026-11-01'
+  verified_on: '2026-12-02'
   sources:
     - url: https://www.budapest-river-cruises.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
@@ -3351,10 +3349,10 @@
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: notre-dame-tickets.com
   relationship: operated
-  verified_on: '2026-09-04'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://www.notre-dame-tickets.com/company-details/
-      evidence: The domain's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://notre-dame-tickets.com/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.paristickets.com/notre-dame/, which names Headout; re-verified 2026-12-02.
 - domain: oklahoma-city-tickets.com
   relationship: operated
   verified_on: '2026-11-01'
@@ -3375,10 +3373,10 @@
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: paestumtickets.com
   relationship: operated
-  verified_on: '2026-09-04'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://www.paestumtickets.com/company-details/
-      evidence: The domain's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://paestumtickets.com/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.tickets-naples.com/archeological-park-of-paestum/, which names Headout; re-verified 2026-12-02.
 - domain: pamukkale-tours.com
   relationship: operated
   verified_on: '2026-11-01'
@@ -3591,7 +3589,7 @@
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: versailles-palace-tickets.com
   relationship: operated
-  verified_on: '2026-11-01'
+  verified_on: '2026-12-02'
   sources:
     - url: https://www.versailles-palace-tickets.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
@@ -3669,238 +3667,238 @@
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: book.shenzhen-tickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.shenzhen-tickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.shenzhen-tickets.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.shenzhen-tickets.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.shanghai-tickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.shanghai-tickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.shanghai-tickets.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.shanghai-tickets.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.postojnacavetickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.postojnacavetickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.postojnacavetickets.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.postojnacavetickets.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.shkoder-tours.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.shkoder-tours.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.shkoder-tours.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.shkoder-tours.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.st-augustine-tickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.st-augustine-tickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.st-augustine-tickets.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.st-augustine-tickets.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.sorrento-tours.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.sorrento-tours.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.sorrento-tours.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.sorrento-tours.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.stavanger-tickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.stavanger-tickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.stavanger-tickets.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.stavanger-tickets.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.stewart-island-tours.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.stewart-island-tours.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.stewart-island-tours.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.stewart-island-tours.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.strasbourg-tours.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.strasbourg-tours.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.strasbourg-tours.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.strasbourg-tours.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.tango-show-tickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.tango-show-tickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.tango-show-tickets.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.tango-show-tickets.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.sunshine-coast-tickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.sunshine-coast-tickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.sunshine-coast-tickets.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.sunshine-coast-tickets.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.jamesbondisland-tours.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.jamesbondisland-tours.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.jamesbondisland-tours.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.jamesbondisland-tours.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.grand-canyon-tours.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.grand-canyon-tours.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.grand-canyon-tours.com/legal/
+      evidence: Live Company details page on this hostname redirects (same hostname) to /legal/, which names Headout and links Help / Sell on Headout (re-verified 2026-12-02).
 - domain: book.jakarta-tickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.jakarta-tickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.jakarta-tickets.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.jakarta-tickets.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.guangzhou-tickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.guangzhou-tickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.guangzhou-tickets.com/legal/
+      evidence: Live Company details page on this hostname redirects (same hostname) to /legal/, which names Headout and links Help / Sell on Headout (re-verified 2026-12-02).
 - domain: book.jeju-tickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.jeju-tickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.jeju-tickets.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.jeju-tickets.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.jesolo-tours.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.jesolo-tours.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.jesolo-tours.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.jesolo-tours.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.macau-tickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.macau-tickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.macau-tickets.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.macau-tickets.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.key-west-tours.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.key-west-tours.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.key-west-tours.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.key-west-tours.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.koh-samui-tours.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.koh-samui-tours.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.koh-samui-tours.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.koh-samui-tours.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.mauritius-tickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.mauritius-tickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.mauritius-tickets.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.mauritius-tickets.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.kaikoura-tours.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.kaikoura-tours.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.kaikoura-tours.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.kaikoura-tours.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.lakegenevatickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.lakegenevatickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.lakegenevatickets.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.lakegenevatickets.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.lake-garda-tours.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.lake-garda-tours.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.lake-garda-tours.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.lake-garda-tours.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.lombok-tickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.lombok-tickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.lombok-tickets.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.lombok-tickets.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.leipzig-tickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.leipzig-tickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.leipzig-tickets.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.leipzig-tickets.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.mandurah-tickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.mandurah-tickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.mandurah-tickets.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.mandurah-tickets.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.melaka-tickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.melaka-tickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.melaka-tickets.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.melaka-tickets.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.nairobi-tours.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.nairobi-tours.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.nairobi-tours.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.nairobi-tours.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.muscat-tours.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.muscat-tours.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.muscat-tours.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.muscat-tours.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.melaka-tours.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.melaka-tours.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.melaka-tours.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.melaka-tours.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.oklahoma-city-tickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.oklahoma-city-tickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.oklahoma-city-tickets.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.oklahoma-city-tickets.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.paestumtickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.paestumtickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.paestumtickets.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.paestumtickets.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.hiroshima-tickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.hiroshima-tickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.hiroshima-tickets.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.hiroshima-tickets.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.heidelberg-tickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.heidelberg-tickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.heidelberg-tickets.com/legal/
+      evidence: Live Company details page on this hostname redirects (same hostname) to /legal/, which names Headout and links Help / Sell on Headout (re-verified 2026-12-02).
 - domain: book.groningen-tickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.groningen-tickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.groningen-tickets.com/legal/
+      evidence: Live Company details page on this hostname redirects (same hostname) to /legal/, which names Headout and links Help / Sell on Headout (re-verified 2026-12-02).
 - domain: book.golden-circle-tour.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.golden-circle-tour.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.golden-circle-tour.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.golden-circle-tour.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: book.gulbenkiantickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.gulbenkiantickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.gulbenkiantickets.com/legal/
+      evidence: Live Company details page on this hostname redirects (same hostname) to /legal/, which names Headout and links Help / Sell on Headout (re-verified 2026-12-02).
 - domain: book.innsbruck-tickets.com
   relationship: operated
-  verified_on: '2026-09-28'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://book.innsbruck-tickets.com/company-details/
-      evidence: The exact hostname's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+    - url: https://book.innsbruck-tickets.com/legal/
+      evidence: The live Company details page on this hostname redirects same-hostname to https://book.innsbruck-tickets.com/legal/, which names Headout as the legal entity (re-verified 2026-12-02).
 - domain: australia-day-tours.com
   relationship: operated
   verified_on: '2026-10-07'
@@ -3933,7 +3931,7 @@
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: dachau-tour.com
   relationship: operated
-  verified_on: '2026-11-01'
+  verified_on: '2026-12-02'
   sources:
     - url: https://www.dachau-tour.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
@@ -4023,7 +4021,7 @@
       evidence: The live legal page identifies Headout Inc. as the legal entity for this website, with registration number 5541011 and legal contact.
 - domain: marrakesh-tickets.com
   relationship: operated
-  verified_on: '2026-10-07'
+  verified_on: '2026-12-02'
   sources:
     - url: https://www.marrakesh-tickets.com/company-details/
       evidence: The live legal page identifies Headout Inc. as the legal entity for this website and provides its registration number 5541011 and legal contact.
@@ -4161,10 +4159,10 @@
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: tourlandish.com
   relationship: operated
-  verified_on: '2026-11-02'
+  verified_on: '2026-12-02'
   sources:
-    - url: https://tourlandish.com/legal/
-      evidence: The domain (and www host) 301-redirects to https://www.headout.com/legal/; Headout's privacy policy lists 'Tourlandish Online Ventures Private Limited' among its operating subsidiaries, matching the domain's registered brand name.
+    - url: https://tourlandish.com/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.headout.com/legal/, which names Headout; re-verified 2026-12-02.
 - domain: tours-banff.com
   relationship: operated
   verified_on: '2026-11-01'
