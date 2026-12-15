@@ -1393,6 +1393,12 @@
   sources:
     - url: https://www.palmtowertickets.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
+- domain: panama-city-tours.com
+  relationship: operated
+  verified_on: '2026-12-15'
+  sources:
+    - url: https://www.panama-city-tours.com/legal/
+      evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: paristickets.com
   relationship: operated
   verified_on: '2026-11-01'
@@ -1681,12 +1687,24 @@
   sources:
     - url: https://www.royalpalaceofnaplestickets.com/company-details/
       evidence: The domain's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
+- domain: sacred-valley-tours.com
+  relationship: operated
+  verified_on: '2026-12-15'
+  sources:
+    - url: https://www.sacred-valley-tours.com/legal/
+      evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: safariworldbangkoktickets.com
   relationship: operated
   verified_on: '2026-12-02'
   sources:
     - url: https://safariworldbangkoktickets.com/company-details/
       evidence: The live Company details page on this hostname redirects to https://www.bangkok-tickets.com/safari-world/, which names Headout; re-verified 2026-12-02.
+- domain: salta-tours.com
+  relationship: operated
+  verified_on: '2026-12-15'
+  sources:
+    - url: https://www.salta-tours.com/legal/
+      evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: salzburg-tickets.com
   relationship: operated
   verified_on: '2026-11-01'
