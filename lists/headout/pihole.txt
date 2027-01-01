@@ -1,5 +1,5 @@
 ! Generated from verified records; do not edit.
-! Entries: 639; includes descendants of each listed name.
+! Entries: 636; includes descendants of each listed name.
 ||abudhabi-tickets.com^
 ||abudhabitickets.com^
 ||acropolis-tickets.com^
@@ -611,7 +611,6 @@
 ||visit-lochness.com^
 ||visitburjkhalifa.com^
 ||visitdubaiframe.com^
-||viterbo-tickets.com^
 ||vloretickets.com^
 ||waitomo-tours.com^
 ||walkingtoursdubrovnik.com^
@@ -628,9 +627,7 @@
 ||wonderworks-tickets.com^
 ||wroclaw-tickets.com^
 ||www.dubai-city-tours.com^
-||www.sagradafamiliatickets.com^
 ||www.sydney-day-trips.com^
-||yilan-tickets.com^
 ||yogyakarta-tickets.com^
 ||zakopane-tickets.com^
 ||zermatt-tickets.com^

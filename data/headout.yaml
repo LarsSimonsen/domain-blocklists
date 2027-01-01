@@ -2323,12 +2323,6 @@
   sources:
     - url: https://www.visitburjkhalifa.com/company-details/
       evidence: The live Company details page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
-- domain: viterbo-tickets.com
-  relationship: operated
-  verified_on: '2026-09-04'
-  sources:
-    - url: https://www.viterbo-tickets.com/company-details/
-      evidence: The domain's live legal/terms page includes direct Headout operator language and exposes Headout legal identifiers.
 - domain: vloretickets.com
   relationship: operated
   verified_on: '2026-11-01'
@@ -2378,13 +2372,6 @@
     - url: https://www.dubai-city-tours.com/legal/
       evidence: The live Legal page on this exact hostname names Headout Inc. as its legal entity and gives its New York correspondence address, registration number, and legal contact.
   notes: 'Dedicated hostname: the parent domain publishes no addresses at Cloudflare or Google, so it is not covered by this record and must not be substituted for it.'
-- domain: www.sagradafamiliatickets.com
-  relationship: operated
-  verified_on: '2026-11-20'
-  sources:
-    - url: https://www.sagradafamiliatickets.com/company-details/
-      evidence: The live Company details page on this exact hostname names Headout Inc. as its legal entity and gives its New York correspondence address, registration number, and legal contact.
-  notes: 'Dedicated hostname: the parent domain publishes no addresses at Cloudflare or Google, so it is not covered by this record and must not be substituted for it.'
 - domain: www.sydney-day-trips.com
   relationship: operated
   verified_on: '2026-11-20'
@@ -2392,12 +2379,6 @@
     - url: https://www.sydney-day-trips.com/company-details/
       evidence: The live Company details page on this exact hostname names Headout Inc. as its legal entity and gives its New York correspondence address, registration number, and legal contact.
   notes: 'Dedicated hostname: the parent domain publishes no addresses at Cloudflare or Google, so it is not covered by this record and must not be substituted for it.'
-- domain: yilan-tickets.com
-  relationship: operated
-  verified_on: '2026-09-04'
-  sources:
-    - url: https://www.yilan-tickets.com/company-details/
-      evidence: The domain's live legal/terms page includes direct Headout operator language and exposes Headout legal identifiers.
 - domain: zakopane-tickets.com
   relationship: operated
   verified_on: '2026-11-01'
