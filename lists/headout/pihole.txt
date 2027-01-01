@@ -1,5 +1,5 @@
 ! Generated from verified records; do not edit.
-! Entries: 636; includes descendants of each listed name.
+! Entries: 587; includes descendants of each listed name.
 ||abudhabi-tickets.com^
 ||abudhabitickets.com^
 ||acropolis-tickets.com^
@@ -8,23 +8,19 @@
 ||agafay-desert.tours^
 ||airporttransfertickets.com^
 ||alaska-tickets.com^
-||alcazar-seville-tickets.com^
 ||alexandria-tours.com^
 ||algarve-tour.com^
 ||alicante-tickets.com^
 ||almeria-tickets.com^
 ||amalficoast-tours.com^
 ||amman-tours.com^
-||amsterdam-airport-express-tickets.com^
 ||andorra-tours.com^
 ||antelope-canyon-tours.com^
 ||aosta-tickets.com^
 ||aquarium-tickets.com^
-||arlandaexpresstickets.com^
 ||atlanta-tours.com^
 ||atlas-mountain-tours.com^
 ||auckland-tours.com^
-||australia-day-tours.com^
 ||australia-tickets.com^
 ||auvergnetickets.com^
 ||azores-tour.com^
@@ -35,7 +31,6 @@
 ||bangkok-tickets.com^
 ||barcelona-aerobus-tickets.com^
 ||barcelona-tickets.com^
-||barcelonacathedral-tickets.com^
 ||bari-tours.com^
 ||basilicacisterntickets.com^
 ||basque-country-tours.com^
@@ -49,7 +44,6 @@
 ||birminghamtickets.com^
 ||blackpool-tickets.com^
 ||bled-tours.com^
-||blue-mountain-day-tours.com^
 ||bluemosquetickets.com^
 ||boletos-mexico.com^
 ||bologna-tickets.com^
@@ -100,7 +94,6 @@
 ||book.sydney-day-trips.com^
 ||book.tango-show-tickets.com^
 ||bordeauxtickets.fr^
-||borghesegallerytickets.com^
 ||bosphorus-cruises.com^
 ||boston-ticket.com^
 ||brancastletours.com^
@@ -114,13 +107,11 @@
 ||bucharest-tickets.com^
 ||budapest-baths.com^
 ||budapest-river-cruises.com^
-||budapest-tickets.com^
 ||busan-tickets.com^
 ||cabaret-paris.com^
 ||cabo-tickets.com^
 ||cairnstickets.com^
 ||cairo-ticket.com^
-||cairo-tickets.com^
 ||canal-cruise-amsterdam.com^
 ||canary-island-tours.com^
 ||canberra-tours.com^
@@ -129,10 +120,8 @@
 ||capetown-tickets.com^
 ||carcassonne-tickets.com^
 ||casamila-tickets.com^
-||castel-sant-angelo-ticket.com^
 ||casteldelmonte-tickets.com^
 ||chamonix-tours.com^
-||chaopharayacruises.com^
 ||chaophrayacruises.com^
 ||chefchaouen-tours.com^
 ||chengdu-tickets.com^
@@ -144,7 +133,6 @@
 ||christ-the-redeemer-tickets.com^
 ||christchurch-tickets.com^
 ||cinque-terre-tours.com^
-||ciudadelasartesylasciencias.com^
 ||clearwater-tours.com^
 ||cleveland-tours.com^
 ||cologne-tickets.com^
@@ -159,30 +147,24 @@
 ||dallas-tours.com^
 ||danangtickets.com^
 ||darwin-tickets.com^
-||day-tours-egypt.com^
 ||delphi-tours.com^
 ||denhaag-tickets.com^
 ||desert-safari-dxb.com^
 ||dhow-cruise.com^
 ||doha-tickets.com^
 ||dolmabahcepalace-tickets.com^
-||dolphinariumtickets.com^
 ||dourovalley-tours.com^
 ||downtonabbey-tours.com^
-||dubai-safari-park.com^
 ||dubai-tickets.co^
 ||dublin-ticket.com^
 ||dubrovniktickets.com^
 ||dunedin-tours.com^
-||duomo-florence.com^
 ||dusseldorf-tickets.com^
 ||edinburgh-tickets.com^
 ||egypt-tickets.com^
 ||elbphilharmonietours.com^
 ||elcalafate-tours.com^
 ||enkhuizen-tickets.com^
-||entradas-almeria.com^
-||etna-escursione.com^
 ||europe-train-passes.com^
 ||everglades-tickets.com^
 ||explore-great-barrier-reef.com^
@@ -203,8 +185,6 @@
 ||geneva-tickets.com^
 ||genoa-tickets.com^
 ||genting-highlands-tickets.com^
-||gentingcablecartickets.com^
-||georgia-aquarium-tickets.com^
 ||giants-causeway-tours.com^
 ||girona-tickets.com^
 ||glasgow-tickets.com^
@@ -215,8 +195,6 @@
 ||gondola-rides-venice.com^
 ||gpmotorsportstickets.com^
 ||granada-tickets.com^
-||grancanaria-tickets.com^
-||grand-canyon-helicopters.com^
 ||grand-canyon-tours.com^
 ||groningen-tickets.com^
 ||guangzhou-tickets.com^
@@ -259,7 +237,6 @@
 ||jeju-tickets.com^
 ||jeronimosmonasterytickets.com^
 ||jesolo-tours.com^
-||jewelchangitickets.com^
 ||jungfraujochtickets.com^
 ||kaikoura-tours.com^
 ||kangaroo-island-tours.com^
@@ -274,7 +251,6 @@
 ||kravica-waterfall-tickets.com^
 ||krkanationalparktickets.com^
 ||kuala-lumpur-tickets.com^
-||kuranda-tours.com^
 ||kyototickets.com^
 ||lake-como-tours.com^
 ||lake-garda-tours.com^
@@ -284,7 +260,6 @@
 ||laspezia-tour.com^
 ||lasvegas-ticket.com^
 ||lausannetours.com^
-||leaningtowerofpisa-tickets.com^
 ||leipzig-tickets.com^
 ||les-epesses-tickets.com^
 ||lisboacitycard.com^
@@ -299,7 +274,6 @@
 ||macau-tickets.com^
 ||madrid-ticket.com^
 ||madridmusicals.com^
-||maidenstowertickets.com^
 ||malaysia-tickets.com^
 ||malta-tours.com^
 ||manchester-ticket.com^
@@ -312,7 +286,6 @@
 ||medellin-tickets.com^
 ||melaka-tickets.com^
 ||melaka-tours.com^
-||memorial-911-museum-tickets.com^
 ||mendoza-tours.com^
 ||merzouga-desert.tours^
 ||meteora-tours.com^
@@ -328,16 +301,13 @@
 ||mount-fuji.com^
 ||movieparkgermanytickets.com^
 ||mt-batur.com^
-||muenchentickets.com^
 ||munich-ticket.com^
 ||muscat-tours.com^
-||museum-of-future-tickets.com^
 ||nagoyatickets.com^
 ||nairobi-tours.com^
 ||nantou-tickets.com^
 ||neverseatickets.com^
 ||new-orleans-tickets.com^
-||new-york-helicopter.com^
 ||newyorktickets.com^
 ||newzealand-tickets.com^
 ||nha-trang-tickets.com^
@@ -348,8 +318,6 @@
 ||normandy-tours.com^
 ||northern-lights-tour.com^
 ||norway-fjord-tours.com^
-||notre-dame-tickets.com^
-||nycmomatickets.com^
 ||oceanografictickets.com^
 ||okinawatickets.com^
 ||oklahoma-city-tickets.com^
@@ -361,7 +329,6 @@
 ||ottawa-tickets.com^
 ||oxford-tickets.com^
 ||padua-tours.com^
-||paestumtickets.com^
 ||page-tours.com^
 ||palaceofversailles.com^
 ||palmtowertickets.com^
@@ -414,10 +381,7 @@
 ||rotterdam-tickets.com^
 ||rottnestislandtours.com^
 ||rovaniemitours.com^
-||royal-palace-madrid-tickets.com^
-||royalpalaceofnaplestickets.com^
 ||sacred-valley-tours.com^
-||safariworldbangkoktickets.com^
 ||salta-tours.com^
 ||salzburg-tickets.com^
 ||san-antonio-tours.com^
@@ -457,7 +421,6 @@
 ||st-augustine-tickets.com^
 ||st-pauli-hamburg-tickets.com^
 ||st-peters-basilica-tickets.com^
-||statueofliberty-cruises.com^
 ||stavanger-tickets.com^
 ||stewart-island-tours.com^
 ||stockholm-tour.com^
@@ -477,16 +440,12 @@
 ||teanau-tickets.com^
 ||teide-volcano.com^
 ||temple-of-zeus.com^
-||templeofposeidon-tours.com^
 ||teotihuacantours.com^
 ||thames-river-cruise.com^
 ||the-hague-tickets.com^
-||theaindubai.com^
 ||theauschwitztours.com^
 ||themeparkstickets.com^
-||theshardtickets.co.uk^
 ||thessalonikitickets.com^
-||thetoppenangtickets.com^
 ||thevaticantickets.com^
 ||ticket-budapest.com^
 ||tickets-amsterdam.com^
@@ -508,7 +467,6 @@
 ||tickets-krakow.com^
 ||tickets-lisbon.com^
 ||tickets-liverpool.com^
-||tickets-london.co.uk^
 ||tickets-machu-picchu.com^
 ||tickets-malaga.com^
 ||tickets-mallorca.com^
@@ -595,7 +553,6 @@
 ||turkish-baths.com^
 ||uk-rail-pass.com^
 ||umbriatickets.com^
-||upo2tickets.co.uk^
 ||utrecht-tickets.com^
 ||valleyofthekings-tours.com^
 ||vancouver-tours.com^
@@ -606,10 +563,8 @@
 ||versailles-palace-tickets.com^
 ||versailles.paris^
 ||vienna-concert-tickets.com^
-||villaromanadelcasale-tickets.com^
 ||visit-cliffs-of-moher.com^
 ||visit-lochness.com^
-||visitburjkhalifa.com^
 ||visitdubaiframe.com^
 ||vloretickets.com^
 ||waitomo-tours.com^
@@ -620,19 +575,15 @@
 ||whitsundays-tours.com^
 ||wieliczka-salt-mine-tours.com^
 ||wien-tickets.com^
-||wildwaditickets.com^
 ||williamsburg-tickets.com^
 ||wilsons-promontory-tours.com^
 ||wineglassbay-tours.com^
-||wonderworks-tickets.com^
 ||wroclaw-tickets.com^
 ||www.dubai-city-tours.com^
-||www.sydney-day-trips.com^
 ||yogyakarta-tickets.com^
 ||zakopane-tickets.com^
 ||zermatt-tickets.com^
 ||zhuhai-tickets.com^
 ||zipline-tickets.com^
 ||zoo-tickets.com^
-||zoomarinealgarvetickets.com^
 ||zurich-tour.com^
