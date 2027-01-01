@@ -137,6 +137,25 @@ class BlocklistsTests(unittest.TestCase):
 
     @patch.object(app, "build_opener")
     @patch.object(app, "dns_addresses")
+    def test_review_reports_why_a_source_is_unavailable(self, dns, fetch):
+        url = "https://example.com/legal"
+        fetch.return_value.open.side_effect = HTTPError(url, 404, "Not Found", {}, None)
+        self.assertEqual(app.review([record()]), [
+            f"tenant.example.com: source unavailable (HTTP Error 404: Not Found); check manually ({url})"])
+
+    @patch.object(app, "build_opener")
+    @patch.object(app, "dns_addresses")
+    def test_review_reports_empty_202_as_unavailable(self, dns, fetch):
+        response = MagicMock(status=202)
+        response.geturl.return_value = "https://example.com/legal"
+        response.read.return_value = b""
+        fetch.return_value.open.return_value.__enter__.return_value = response
+        self.assertIn("source unavailable (challenge status 202)", app.review([record()])[0])
+        response.read.return_value = b"<p>A page</p>"
+        self.assertEqual(app.review([record()]), [])
+
+    @patch.object(app, "build_opener")
+    @patch.object(app, "dns_addresses")
     def test_review_emits_findings_before_later_failure(self, dns, fetch):
         emitted = []
         dns.side_effect = [OSError("inconclusive"), RuntimeError("interrupted")]
