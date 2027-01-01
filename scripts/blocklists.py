@@ -168,6 +168,13 @@ def dns_addresses(domain):
     raise OSError("public DNS checks inconclusive")
 
 
+def resolves(domain):
+    try:
+        return bool(dns_addresses(domain))
+    except OSError:
+        return False
+
+
 def public_connection(connection_type, host, **kwargs):
     connection = connection_type(host, **kwargs)
     def connect(address, timeout, source_address=None):
@@ -209,7 +216,10 @@ def review(records, emit=None):
         try:
             dns_addresses(domain)
         except OSError as error:
-            findings.append(f"{domain}: {error}; check manually")
+            # A bare domain often has no address while its website runs on www.
+            hosts = {urlsplit(source["url"]).hostname for source in entry["sources"]}
+            if not any(resolves(host) for host in hosts if host.endswith("." + domain)):
+                findings.append(f"{domain}: {error}; check manually")
         for source in entry["sources"]:
             url = source["url"]
             if url not in checked_sources:
