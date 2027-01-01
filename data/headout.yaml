@@ -3482,6 +3482,12 @@
   sources:
     - url: https://www.tour-cyprus.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
+- domain: tourlandish.com
+  relationship: operated
+  verified_on: '2026-12-02'
+  sources:
+    - url: https://tourlandish.com/company-details/
+      evidence: The live Company details page on this hostname redirects to https://www.headout.com/legal/, which names Headout; re-verified 2026-12-02.
 - domain: tours-banff.com
   relationship: operated
   verified_on: '2026-11-01'

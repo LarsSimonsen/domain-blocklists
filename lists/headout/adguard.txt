@@ -1,5 +1,5 @@
 ! Generated from verified records; do not edit.
-! Entries: 586; includes descendants of each listed name.
+! Entries: 587; includes descendants of each listed name.
 ||abudhabi-tickets.com^
 ||abudhabitickets.com^
 ||acropolis-tickets.com^
@@ -493,6 +493,7 @@
 ||toronto-tours.com^
 ||toulouse-tickets.com^
 ||tour-cyprus.com^
+||tourlandish.com^
 ||tours-alicante.com^
 ||tours-antalya.com^
 ||tours-austin.com^
