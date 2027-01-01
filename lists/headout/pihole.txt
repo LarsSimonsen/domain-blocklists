@@ -1,5 +1,5 @@
 ! Generated from verified records; do not edit.
-! Entries: 587; includes descendants of each listed name.
+! Entries: 584; includes descendants of each listed name.
 ||abudhabi-tickets.com^
 ||abudhabitickets.com^
 ||acropolis-tickets.com^
@@ -305,7 +305,6 @@
 ||muscat-tours.com^
 ||nagoyatickets.com^
 ||nairobi-tours.com^
-||nantou-tickets.com^
 ||neverseatickets.com^
 ||new-orleans-tickets.com^
 ||newyorktickets.com^
@@ -326,7 +325,6 @@
 ||osaka-tickets.com^
 ||oslo-tickets.com^
 ||ostia-antica-tickets.com^
-||ottawa-tickets.com^
 ||oxford-tickets.com^
 ||padua-tours.com^
 ||page-tours.com^
@@ -337,7 +335,6 @@
 ||paristickets.com^
 ||pattaya-tickets.com^
 ||penang-tickets.com^
-||penang-tours.com^
 ||penapalacetickets.com^
 ||penha-tickets.com^
 ||peritomoreno.com^

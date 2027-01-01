@@ -991,12 +991,6 @@
   sources:
     - url: https://www.nagoyatickets.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
-- domain: nantou-tickets.com
-  relationship: operated
-  verified_on: '2026-09-04'
-  sources:
-    - url: https://www.nantou-tickets.com/company-details/
-      evidence: The domain's live legal/terms page includes direct Headout operator language and exposes Headout legal identifiers.
 - domain: new-orleans-tickets.com
   relationship: operated
   verified_on: '2027-01-01'
@@ -1111,12 +1105,6 @@
   sources:
     - url: https://www.pattaya-tickets.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
-- domain: penang-tours.com
-  relationship: operated
-  verified_on: '2026-09-04'
-  sources:
-    - url: https://www.penang-tours.com/company-details/
-      evidence: The domain's live legal/terms page includes direct Headout operator language and exposes Headout legal identifiers.
 - domain: perth-tickets.com
   relationship: operated
   verified_on: '2027-01-01'
@@ -2750,12 +2738,6 @@
   sources:
     - url: https://www.oklahoma-city-tickets.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
-- domain: ottawa-tickets.com
-  relationship: operated
-  verified_on: '2026-09-04'
-  sources:
-    - url: https://www.ottawa-tickets.com/company-details/
-      evidence: The domain's live Company details page lists Headout Inc. as the legal entity and provides its New York correspondence address, registration number 5541011, and legal@headout.com contact.
 - domain: padua-tours.com
   relationship: operated
   verified_on: '2027-01-01'
