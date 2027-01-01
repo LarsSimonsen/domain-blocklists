@@ -303,7 +303,6 @@ munich-ticket.com
 muscat-tours.com
 nagoyatickets.com
 nairobi-tours.com
-nantou-tickets.com
 neverseatickets.com
 new-orleans-tickets.com
 newyorktickets.com
@@ -324,7 +323,6 @@ orlando-ticket.com
 osaka-tickets.com
 oslo-tickets.com
 ostia-antica-tickets.com
-ottawa-tickets.com
 oxford-tickets.com
 padua-tours.com
 page-tours.com
@@ -335,7 +333,6 @@ panama-city-tours.com
 paristickets.com
 pattaya-tickets.com
 penang-tickets.com
-penang-tours.com
 penapalacetickets.com
 penha-tickets.com
 peritomoreno.com
