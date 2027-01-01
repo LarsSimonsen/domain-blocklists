@@ -156,6 +156,26 @@ class BlocklistsTests(unittest.TestCase):
 
     @patch.object(app, "build_opener")
     @patch.object(app, "dns_addresses")
+    def test_review_accepts_dns_on_a_source_hostname_below_the_domain(self, dns, fetch):
+        def addresses(name):
+            if name not in resolving:
+                raise OSError("no addresses returned by Cloudflare and Google")
+            return ["192.0.2.1"]
+        dns.side_effect = addresses
+        entry = record("site.example")
+        url = entry["sources"][0]["url"] = "https://www.site.example/legal/"
+        fetch.return_value.open.return_value.__enter__.return_value.geturl.return_value = url
+        resolving = {"www.site.example"}
+        self.assertEqual(app.review([entry]), [])
+        resolving = set()
+        self.assertIn("no addresses returned", app.review([entry])[0])
+        entry["sources"][0]["url"] = url = "https://other.example/legal/"
+        fetch.return_value.open.return_value.__enter__.return_value.geturl.return_value = url
+        resolving = {"other.example"}
+        self.assertIn("no addresses returned", app.review([entry])[0])
+
+    @patch.object(app, "build_opener")
+    @patch.object(app, "dns_addresses")
     def test_review_emits_findings_before_later_failure(self, dns, fetch):
         emitted = []
         dns.side_effect = [OSError("inconclusive"), RuntimeError("interrupted")]
