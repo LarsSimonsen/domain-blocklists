@@ -217,11 +217,13 @@ def review(records, emit=None):
                     request = Request(url, headers={"User-Agent": "domain-blocklists-review/1.0"})
                     with opener.open(request, timeout=15) as response:
                         final = response.geturl()
+                        if response.status == 202 and not response.read(1024).strip():
+                            raise OSError("challenge status 202")  # A bot challenge, not a page.
                         checked_sources[url] = (
                             f"source redirected to {final}; confirm evidence manually"
                             if final != url else None)
-                except (OSError, ValueError, http.client.HTTPException):
-                    checked_sources[url] = "source unavailable; check manually"
+                except (OSError, ValueError, http.client.HTTPException) as error:
+                    checked_sources[url] = f"source unavailable ({error}); check manually"
             if checked_sources[url]:
                 findings.append(f"{domain}: {checked_sources[url]} ({url})")
         if emit:
