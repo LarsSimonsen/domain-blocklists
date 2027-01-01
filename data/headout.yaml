@@ -3484,10 +3484,10 @@
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: tourlandish.com
   relationship: operated
-  verified_on: '2026-12-02'
+  verified_on: '2027-01-01'
   sources:
-    - url: https://tourlandish.com/company-details/
-      evidence: The live Company details page on this hostname redirects to https://www.headout.com/legal/, which names Headout; re-verified 2026-12-02.
+    - url: https://www.headout.com/privacy-policy/
+      evidence: Headout's live privacy policy lists Tourlandish Online Ventures Private Limited among its subsidiaries. The policy does not name this domain, which redirects to headout.com.
 - domain: tours-banff.com
   relationship: operated
   verified_on: '2026-11-01'
