@@ -68,6 +68,8 @@ An evidence packet is one JSON object in the record schema. It is the same objec
 
 For records flagged by the monthly review, run `python scripts/blocklists.py review --list headout --domain x.example.com` for the availability signal, then steps 2 to 7 with `--replace`. If the page no longer names the subject, or cannot be retrieved after the retries in AGENTS.md, propose removal in the PR instead of changing the record. Never recertify silently.
 
+Before proposing a removal, check the name's subdomains, because removing a record also unblocks them. Check `book.<name>` and every subdomain seen in certificates, links, or web scans. If one still names the subject on its own legal page, add that exact hostname as its own record in the same PR. On 2027-01-01, 121 removals skipped this step and unblocked 108 live hosts.
+
 ## Finish
 
 If the record count changed, update both counts in README.md: the Lists table and the Use section. Commit `data/*.yaml` and the regenerated `lists/` together and open a pull request; do not merge. Report the verified changes, the rejected candidates with their reasons, the retry queue, and the checks that ran. Say that a checkpoint exists outside the repository without quoting its path.

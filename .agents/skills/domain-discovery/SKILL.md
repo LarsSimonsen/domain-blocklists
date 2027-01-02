@@ -37,6 +37,8 @@ hostname,lane,source,status,attempts,requested_url,final_url,http_status,retriev
 
    | Lane | How | Cost | Precision |
    | --- | --- | --- | --- |
+   | Booking hosts | `book.<name>` for every generated, redirected, dead, or removed name, even when `<name>` itself has no DNS. Headout's booking hosts stay live after the main site is gone; on 2027-01-02 this gave 42 new hosts and 108 on removed domains | DNS plus one fetch each | High |
+   | Web scan search | Search urlscan.io for pages that contacted the subject's own hosts (`domain:headout.com`, `domain:cdn-imgix.headout.com`). Finds names no pattern predicts, including subdomains. The anonymous API returned only about the last 30 days and allows 30 searches a minute and 100 an hour | A few searches | Low: most hits are affiliates that load the subject's images |
    | Subject's destination list | Fetch the subject's public sitemap once; combine each city or attraction slug with the observed suffixes (`-tickets`, `-tours`, `-ticket`, `-tour`, `-cruises`) and the dominant TLD | One fetch | High |
    | Variant expansion | For each verified `x-tickets.com` queue `x-tours.com`, `xtickets.com`, `x-ticket.com`, and the country TLDs already in the set | DNS only | Medium |
    | Certificate transparency | One wildcard query each for `%-tickets.com` and `%-tours.com` on a CT search service | One query | Low |
@@ -45,13 +47,17 @@ hostname,lane,source,status,attempts,requested_url,final_url,http_status,retriev
    | Targeted search | The exact legal-entity string from the evidence page plus the evidence path name | A few searches | Medium |
    | Localization | Language and country variants, only where the set already shows country TLDs | DNS only | Low |
 
+   Add a lane to this table in the same pull request in which it first yields a verified record, with its yield and its false positives.
+
    Infrastructure lanes give leads only. Shared infrastructure, design, images, affiliate links, redirects, and search snippets never establish ownership. Not worth it: reverse-IP or shared-nameserver services and TLD sweeps beyond the observed TLDs.
 3. **Filter the queue** in batches of any size, before any model reads a page:
 
    ```sh
    python scripts/blocklists.py inspect --list headout --domain a.example.com --domain b.example.com
-   python scripts/blocklists.py candidate --domain a.example.com --domain b.example.com --path /company-details --expect "Headout"
+   python scripts/blocklists.py candidate --domain a.example.com --domain b.example.com --path /legal/ --expect "Headout"
    ```
+
+   Headout now serves the statement at `/legal/`; retry a `miss` with `/company-details/`. Before rejecting a name as `unresolved`, `miss`, or `redirected`, also check `www.<name>` and `book.<name>`.
 
    Set the ledger status from the output:
    - `covered_by` non-empty in the inspect packet: `rejected`, already blocked.
