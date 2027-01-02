@@ -1,5 +1,5 @@
 ! Generated from verified records; do not edit.
-! Entries: 584; includes descendants of each listed name.
+! Entries: 593; includes descendants of each listed name.
 ||abudhabi-tickets.com^
 ||abudhabitickets.com^
 ||acropolis-tickets.com^
@@ -155,6 +155,7 @@
 ||dolmabahcepalace-tickets.com^
 ||dourovalley-tours.com^
 ||downtonabbey-tours.com^
+||dubai-city-tours.com^
 ||dubai-tickets.co^
 ||dublin-ticket.com^
 ||dubrovniktickets.com^
@@ -167,7 +168,9 @@
 ||enkhuizen-tickets.com^
 ||europe-train-passes.com^
 ||everglades-tickets.com^
+||experienceindia.tours^
 ||explore-great-barrier-reef.com^
+||fado-show-tickets.com^
 ||fijitickets.com^
 ||flamenco-show-tickets.com^
 ||foxglacier-tours.com^
@@ -192,6 +195,7 @@
 ||go-skydiving.com^
 ||gold-coast-tickets.com^
 ||golden-circle-tour.com^
+||golden-triangle-india.tours^
 ||gondola-rides-venice.com^
 ||gpmotorsportstickets.com^
 ||granada-tickets.com^
@@ -207,6 +211,7 @@
 ||hanoi-tickets.com^
 ||harry-potter-tokyo-studio-tours.com^
 ||hattawadihubtickets.com^
+||headout-india.com^
 ||headout.com^
 ||heidelberg-tickets.com^
 ||helicopter-tour-dubai.com^
@@ -227,6 +232,7 @@
 ||hurghadatickets.com^
 ||iguazufalls-tickets.com^
 ||imgworldstickets.com^
+||india-triangle-tours.com^
 ||innsbruck-tickets.com^
 ||interlaken-tickets.com^
 ||jakarta-tickets.com^
@@ -257,6 +263,7 @@
 ||lake-maggiore.com^
 ||lakegenevatickets.com^
 ||langkawi-tickets.com^
+||lanha-bay.com^
 ||laspezia-tour.com^
 ||lasvegas-ticket.com^
 ||lausannetours.com^
@@ -431,6 +438,7 @@
 ||sydneyoperahousetickets.com^
 ||tainan-tickets.com^
 ||taipei-tickets.com^
+||taj-mahal.tours^
 ||tango-show-tickets.com^
 ||tasman-glacier.com^
 ||tay-ninh-tickets.com^
@@ -479,6 +487,7 @@
 ||tickets-tuscany.com^
 ||tickets-valencia.com^
 ||tickets-venice.com^
+||tickets-vietnam.com^
 ||ticketsbrighton.com^
 ||ticketsbuenosaires.com^
 ||ticketsfigueres.com^

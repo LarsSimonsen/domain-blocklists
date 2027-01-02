@@ -439,6 +439,12 @@
   sources:
     - url: https://www.downtonabbey-tours.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
+- domain: dubai-city-tours.com
+  relationship: operated
+  verified_on: '2027-01-01'
+  sources:
+    - url: https://www.dubai-city-tours.com/legal/
+      evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: dubai-tickets.co
   relationship: operated
   verified_on: '2027-01-01'
@@ -481,11 +487,23 @@
   sources:
     - url: https://www.europe-train-passes.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
+- domain: experienceindia.tours
+  relationship: operated
+  verified_on: '2027-01-01'
+  sources:
+    - url: https://www.experienceindia.tours/legal/
+      evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: explore-great-barrier-reef.com
   relationship: operated
   verified_on: '2027-01-01'
   sources:
     - url: https://www.explore-great-barrier-reef.com/legal/
+      evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
+- domain: fado-show-tickets.com
+  relationship: operated
+  verified_on: '2027-01-01'
+  sources:
+    - url: https://www.fado-show-tickets.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: flamenco-show-tickets.com
   relationship: operated
@@ -571,6 +589,12 @@
   sources:
     - url: https://www.gold-coast-tickets.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
+- domain: golden-triangle-india.tours
+  relationship: operated
+  verified_on: '2027-01-01'
+  sources:
+    - url: https://www.golden-triangle-india.tours/legal/
+      evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: gondola-rides-venice.com
   relationship: operated
   verified_on: '2026-12-02'
@@ -606,6 +630,12 @@
   verified_on: '2027-01-01'
   sources:
     - url: https://www.hanoi-tickets.com/legal/
+      evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
+- domain: headout-india.com
+  relationship: operated
+  verified_on: '2027-01-01'
+  sources:
+    - url: https://www.headout-india.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: headout.com
   relationship: operated
@@ -703,6 +733,12 @@
   sources:
     - url: https://www.imgworldstickets.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
+- domain: india-triangle-tours.com
+  relationship: operated
+  verified_on: '2027-01-01'
+  sources:
+    - url: https://www.india-triangle-tours.com/legal/
+      evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: interlaken-tickets.com
   relationship: operated
   verified_on: '2027-01-01'
@@ -792,6 +828,12 @@
   verified_on: '2027-01-01'
   sources:
     - url: https://www.langkawi-tickets.com/legal/
+      evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
+- domain: lanha-bay.com
+  relationship: operated
+  verified_on: '2027-01-01'
+  sources:
+    - url: https://www.lanha-bay.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: laspezia-tour.com
   relationship: operated
@@ -1519,6 +1561,12 @@
   sources:
     - url: https://www.tainan-tickets.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
+- domain: taj-mahal.tours
+  relationship: operated
+  verified_on: '2027-01-01'
+  sources:
+    - url: https://www.taj-mahal.tours/legal/
+      evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: tasman-glacier.com
   relationship: operated
   verified_on: '2027-01-01'
@@ -1734,6 +1782,12 @@
   verified_on: '2027-01-01'
   sources:
     - url: https://www.tickets-venice.com/legal/
+      evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
+- domain: tickets-vietnam.com
+  relationship: operated
+  verified_on: '2027-01-01'
+  sources:
+    - url: https://www.tickets-vietnam.com/legal/
       evidence: The live Legal page on this website names Headout Inc. as the legal entity and gives its New York correspondence address.
 - domain: ticketsbrighton.com
   relationship: operated
