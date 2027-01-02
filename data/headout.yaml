@@ -2047,6 +2047,13 @@
   sources:
     - url: https://new-york-historical-society.new-york-tickets.com/legal/
       evidence: The live Legal page on this hostname names Headout Inc. as the legal entity and gives its New York correspondence address.
+- domain: new-york-tickets.com
+  relationship: operated
+  verified_on: '2027-01-02'
+  sources:
+    - url: https://book.new-york-tickets.com/legal/
+      evidence: The live Legal page on this subdomain names Headout Inc. as the legal entity and gives its New York correspondence address. The main site redirects to newyorktickets.com.
+  notes: The whole domain is listed by maintainer decision, because 22 of its subdomains are verified individually as operated by Headout.
 - domain: newyorktickets.com
   relationship: operated
   verified_on: '2027-01-01'
